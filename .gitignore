@@ -1,0 +1,19 @@
+# Blender
+*.blend1
+*.blend2
+*.blend@
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Auditoria gerada
+output/
+reports/
+renders/
+
+# Sistema
+.DS_Store
+Thumbs.db
